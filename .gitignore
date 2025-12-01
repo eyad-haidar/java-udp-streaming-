@@ -1,4 +1,4 @@
-# === تجاهل كل الصور بكل الأنواع وبكل الأماكن ===
+# === Ignore all images of all types and in all places ===
 *.png
 *.jpg
 *.jpeg
@@ -9,7 +9,7 @@
 *.ico
 *.tiff
 
-# مجلدات الصور الشائعة
+# Common image folders
 images/
 img/
 assets/
@@ -19,7 +19,7 @@ static/images/
 public/images/
 resources/
 
-# باقي القالب القديم (نتركه عادي)
+# The rest of the old mold (we leave it as is).
 *.class
 *.log
 *.ctxt
